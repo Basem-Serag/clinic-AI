@@ -1,0 +1,5 @@
+<app-chat-fab (opened)="open()"></app-chat-fab>
+
+@if (isRendered()) {
+  <app-chat-window [open]="isOpen()" (closed)="close()" (minimised)="close()"></app-chat-window>
+}

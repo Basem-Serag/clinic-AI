@@ -1,0 +1,36 @@
+{
+  "name": "emergency-triage-app",
+  "version": "0.0.1",
+  "description": "Frontend-only AI live chat emergency triage assistant with mock Dentally integration",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve --host 127.0.0.1 --port 4310",
+    "build": "ng build",
+    "watch": "ng build --watch --configuration development",
+    "test": "jest --config jest.config.ts --runInBand"
+  },
+  "private": true,
+  "dependencies": {
+    "@angular/common": "20.3.19",
+    "@angular/compiler": "20.3.19",
+    "@angular/core": "20.3.19",
+    "@angular/forms": "20.3.19",
+    "@angular/platform-browser": "20.3.19",
+    "@angular/platform-browser-dynamic": "20.3.19",
+    "@angular/router": "20.3.19",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.6.2",
+    "zone.js": "^0.15.1"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "20.3.19",
+    "@angular/cli": "20.3.19",
+    "@angular/compiler-cli": "20.3.19",
+    "@types/jest": "^30.0.0",
+    "jest": "^30.1.3",
+    "jest-environment-jsdom": "^30.1.2",
+    "jest-preset-angular": "^15.0.1",
+    "typescript": "~5.8.2"
+  },
+  "sideEffects": false
+}

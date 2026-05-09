@@ -1,0 +1,25 @@
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+:root {
+  --clinic-navy: #061A33;
+  --clinic-teal: #008C8C;
+  --clinic-teal-dark: #006F73;
+  --clinic-cyan: #2ED3D0;
+  --clinic-light: #F6FBFC;
+  --clinic-surface: #FFFFFF;
+  --clinic-border: #D7EEF0;
+  --clinic-text: #102033;
+  --clinic-muted: #5D6B7A;
+  --clinic-danger-bg: #FFF1F3;
+  --clinic-danger-border: #F8B4C0;
+  --clinic-danger-text: #A01535;
+}
+
+body {
+  background: linear-gradient(180deg, #f6fbfc 0%, #eef7f8 100%);
+  color: var(--clinic-text);
+}
